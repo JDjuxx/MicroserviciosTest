@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\usermanagement\\usermanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|solutionrelative:usermanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\usermanagement\\usermanagement\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|solutionrelative:usermanagement\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\usermanagement\\usermanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|solutionrelative:usermanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\usermanagement\\usermanagement\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|solutionrelative:usermanagement\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\usermanagement\\usermanagement\\usermanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EBC703AF-301F-489D-9A67-958DDC4552A5}|UserManagement\\UserManagement.csproj|solutionrelative:usermanagement\\usermanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserManagement\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserManagement\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:48:41.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "UserManagement\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:40:32.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Program.cs",
+              "RelativeDocumentMoniker": "UserManagement\\Program.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Program.cs",
+              "RelativeToolTip": "UserManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:23:36.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserManagement\\Models\\User.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\Models\\User.cs",
+              "RelativeToolTip": "UserManagement\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:25:51.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserManagement.csproj",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\UserManagement.csproj",
+              "RelativeDocumentMoniker": "UserManagement\\UserManagement.csproj",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\UserManagement\\UserManagement\\UserManagement.csproj",
+              "RelativeToolTip": "UserManagement\\UserManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T00:40:03.447Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

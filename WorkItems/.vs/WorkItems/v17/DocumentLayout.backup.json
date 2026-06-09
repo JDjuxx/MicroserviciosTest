@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\controllers\\workitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\controllers\\workitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\services\\workitemassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\services\\workitemassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\repository\\workitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\repository\\workitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\models\\workitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\models\\workitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\models\\workitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\models\\workitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\models\\userworkload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\models\\userworkload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\models\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\models\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|c:\\repos\\juandiego_guevara\\microserviciostest\\workitems\\workitems\\workitems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5141A5F-B08A-4262-BDCE-B7B82E1D5776}|WorkItems\\WorkItems.csproj|solutionrelative:workitems\\workitems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkItemRequest.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\WorkItemRequest.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Models\\WorkItemRequest.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\WorkItemRequest.cs",
+              "RelativeToolTip": "WorkItems\\Models\\WorkItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:04:31.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorkItemAssignmentService.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Services\\WorkItemAssignmentService.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Services\\WorkItemAssignmentService.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Services\\WorkItemAssignmentService.cs",
+              "RelativeToolTip": "WorkItems\\Services\\WorkItemAssignmentService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwEUAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:40:49.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkItemsController.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Controllers\\WorkItemsController.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Controllers\\WorkItemsController.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Controllers\\WorkItemsController.cs",
+              "RelativeToolTip": "WorkItems\\Controllers\\WorkItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:01:51.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserWorkload.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\UserWorkload.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Models\\UserWorkload.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\UserWorkload.cs",
+              "RelativeToolTip": "WorkItems\\Models\\UserWorkload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:23:38.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "WorkItems\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "WorkItems\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:36:48.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserData.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\UserData.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Models\\UserData.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\UserData.cs",
+              "RelativeToolTip": "WorkItems\\Models\\UserData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:20:05.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkItems.csproj",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\WorkItems.csproj",
+              "RelativeDocumentMoniker": "WorkItems\\WorkItems.csproj",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\WorkItems.csproj",
+              "RelativeToolTip": "WorkItems\\WorkItems.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-09T15:35:00.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkItemRepository.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Repository\\WorkItemRepository.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Repository\\WorkItemRepository.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Repository\\WorkItemRepository.cs",
+              "RelativeToolTip": "WorkItems\\Repository\\WorkItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:48:53.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WorkItem.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\WorkItem.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Models\\WorkItem.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Models\\WorkItem.cs",
+              "RelativeToolTip": "WorkItems\\Models\\WorkItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAADdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T15:10:54.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Program.cs",
+              "RelativeDocumentMoniker": "WorkItems\\Program.cs",
+              "ToolTip": "C:\\Repos\\JUANDIEGO_GUEVARA\\MicroserviciosTest\\WorkItems\\WorkItems\\Program.cs",
+              "RelativeToolTip": "WorkItems\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T16:06:07.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
